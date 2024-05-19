@@ -52,20 +52,20 @@
 ### Début de la partie
 Vous lancez le jeu et arrivez dans le menu principal. Vous choisissez rapidement les Wormies Violets. Vous ajustez les paramètres du jeu, sélectionnant un niveau de l'IA "difficile" pour un défi ultime et activant des règles spéciales comme l'augmentation de la vie des Wormies. Vous êtes prêt à en découdre.
 
-*Phase 1 : Exploration et Récolte*
+#Phase 1 : Exploration et Récolte
 La partie commence, et vous vous retrouvez au milieu de rien sous terre.Très vite, vous découvrez un Power-Up "Max Health" derrière une colonne de roche indestructible. Vous décidez de camper à proximité pour bénéficier d’un avantage stratégique.
 
-*Phase 2 : Confrontation*
+#Phase 2 : Confrontation
 Le calme est soudain brisé par un grondement lointain. Vous apercevez un Wormy Rose qui s'approche, armé d'un Bazooka. Il vous a repéré et il n'y a plus de retour en arrière.
 
 Les tirs explosent autour de vous, secouant le sol et projetant des débris dans toutes les directions. Vous utilisez votre grappin pour vous déplacer rapidement, esquivant les roquettes et prenant des positions stratégiques. Votre fusil d'assaut fait feu, chaque balle trouve sa cible, affaiblissant progressivement votre adversaire.
 
-*Phase 3 : Combat rapproché*
+#Phase 3 : Combat rapproché
 Vous vous rapprochez de votre adversaire, et le combat devient plus féroce. Vous échangez des tirs à bout portant, les balles sifflent autour de vous. Vous utilisez votre pioche pour créer des obstacles, déstabilisant votre ennemi.
 
 Finalement, vous voyez une ouverture. Vous chargez en avant, tirant une série de coups précis. Votre adversaire vacille, puis s'effondre. Le Wormy Rose est vaincu. Vous prenez un moment pour reprendre votre souffle, savourant votre victoire.
 
-*Fin de la partie*
+#Fin de la partie
 Le champ de bataille retombe dans un silence assourdissant. Seul le bruit du vent soufflant à travers les débris se fait entendre. Vous avez triomphé dans cette bataille acharnée, défendant avec succès l'honneur des Wormies Violets. Vous célébrez votre victoire, sachant que votre courage et votre habileté ont assuré la survie de votre espèce dans ce monde post-apocalyptique.
 
 

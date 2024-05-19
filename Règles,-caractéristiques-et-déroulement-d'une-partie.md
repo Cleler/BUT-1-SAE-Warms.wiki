@@ -50,29 +50,23 @@
 ## Scénario de déroulement d'une partie
 
 ### Début de la partie
+Vous lancez le jeu et arrivez dans le menu principal. Vous choisissez rapidement les Wormies Violets. Vous ajustez les paramètres du jeu, sélectionnant un niveau de l'IA "difficile" pour un défi ultime et activant des règles spéciales comme l'augmentation de la vie des Wormies. Vous êtes prêt à en découdre.
 
-### Phase 0 : Choix de la faction
+Phase 1 : Exploration et Récolte
+La partie commence, et vous vous retrouvez au milieu de rien sous terre.Très vite, vous découvrez un Power-Up "Max Health" derrière une colonne de roche indestructible. Vous décidez de camper à proximité pour bénéficier d’un avantage stratégique.
 
-Vous choisissez votre faction dans le menu et définissez les paramètres du jeu, comme le niveau de l'IA et les règles spécifiques.
+Phase 2 : Confrontation
+Le calme est soudain brisé par un grondement lointain. Vous apercevez un Wormy Rose qui s'approche, armé d'un Bazooka. Il vous a repéré et il n'y a plus de retour en arrière.
 
-### Phase 1 : Exploration et Récolte
+Les tirs explosent autour de vous, secouant le sol et projetant des débris dans toutes les directions. Vous utilisez votre grappin pour vous déplacer rapidement, esquivant les roquettes et prenant des positions stratégiques. Votre fusil d'assaut fait feu, chaque balle trouve sa cible, affaiblissant progressivement votre adversaire.
 
-La partie commence, et vous explorez la carte à la recherche de Power-Ups pour renforcer votre position. Vous trouvez un Power-Up "Max Health" et restez à proximité pour avoir un avantage stratégique. Vous repérez également un bouclier et le prenez, ajoutant une couche de protection supplémentaire à votre Wormy.
+Phase 3 : Combat rapproché
+Vous vous rapprochez de votre adversaire, et le combat devient plus féroce. Vous échangez des tirs à bout portant, les balles sifflent autour de vous. Vous utilisez votre pioche pour créer des obstacles, déstabilisant votre ennemi.
 
-### Phase 2 : Confrontation
+Finalement, vous voyez une ouverture. Vous chargez en avant, tirant une série de coups précis. Votre adversaire vacille, puis s'effondre. Le Wormy Rose est vaincu. Vous prenez un moment pour reprendre votre souffle, savourant votre victoire.
 
-Soudain, vous repérez votre adversaire, un Wormy Rose armé d'un Bazooka, approchant de votre position. Vous prenez position derrière un rempart de terre et commencez à échanger des tirs. Les explosions secouent le sol tandis que vous évitez habilement les roquettes ennemies.
+Fin de la partie
+Le champ de bataille retombe dans un silence assourdissant. Seul le bruit du vent soufflant à travers les débris se fait entendre. Vous avez triomphé dans cette bataille acharnée, défendant avec succès l'honneur des Wormies Violets. Vous célébrez votre victoire, sachant que votre courage et votre habileté ont assuré la survie de votre espèce dans ce monde post-apocalyptique.
 
-Vous activez votre grappin pour vous déplacer rapidement sur le champ de bataille, esquivant les attaques et cherchant un angle pour riposter. Vous tirez avec précision avec votre fusil d'assaut, infligeant des dégâts à l'ennemi alors qu'il tente désespérément de vous atteindre avec son Bazooka.
-
-### Phase 3 : Combat rapproché
-
-Les tirs continuent de pleuvoir alors que vous vous rapprochez de votre adversaire. Vous échangez des coups de feu à bout portant, évitant les projectiles et utilisant votre pioche pour détruire le terrain et créer des obstacles.
-
-Finalement, vous parvenez à prendre l'avantage, touchant votre adversaire avec une série de tirs bien placés. Vous voyez le Wormy Rose tomber, vaincu. La victoire est entre vos mains.
-
-### Fin de la partie
-
-Le champ de bataille retombe dans le silence, seul le bruit du vent soufflant à travers les débris persiste. Vous avez triomphé dans cette bataille acharnée, défendant avec succès l'honneur des Wormies Violets. Vous célébrez votre victoire, sachant que votre courage et votre habileté ont assuré la survie de votre espèce dans ce monde post-apocalyptique.
 
 

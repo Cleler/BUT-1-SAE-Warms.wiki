@@ -15,9 +15,10 @@
   - Groupe de rochers indestructibles qui peuvent servir de protection.
 
 
-- **Avant la partie:**
+- **Avant la partie :**
   - Choix de la faction.
   - Choix du niveau de l'IA (facile, normal, difficile).
+  - Possibilité de changer certaines règles du jeu (Augmenter ou diminuer la vie des wormy/leurs nombres de vies, etc) 
 
 - **Power-Ups :**
   - **Max Health** : Remet la vie du Wormy à 100%.
@@ -52,7 +53,7 @@
 
 ### Phase 0 : Choix de la faction
 
-Vous choisissez votre faction dans le menu et définissez les paramètres du jeu, comme le niveau de l'IA et les règles spécifiques. Vous sélectionnez également 3 compétences parmi une dizaine disponibles pour personnaliser votre Wormy.
+Vous choisissez votre faction dans le menu et définissez les paramètres du jeu, comme le niveau de l'IA et les règles spécifiques.
 
 ### Phase 1 : Exploration et Récolte
 

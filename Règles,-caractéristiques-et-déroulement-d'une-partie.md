@@ -12,11 +12,12 @@
 - **Terrain :**
   - Possibilité de détruire le terrain avec la pioche ou les armes.
   - Possibilité de reconstruire le terrain avec la pioche.
+  - Groupe de rochers indestructibles qui peuvent servir de protection.
+
 
 - **Avant la partie:**
   - Choix de la faction.
   - Choix du niveau de l'IA (facile, normal, difficile).
-  - Groupe de rochers indestructibles qui peuvent servir de protection.
 
 - **Power-Ups :**
   - **Max Health** : Remet la vie du Wormy à 100%.

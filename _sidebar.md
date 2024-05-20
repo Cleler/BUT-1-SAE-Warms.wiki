@@ -7,4 +7,5 @@
   - [Cas d'utilisation](cahier-des-charges/cas-d-utilisation)
   - [Planning et Répartition des Tâches](cahier-des-charges/planning-et-repartition-des-taches)
   - [Vision Board](cahier-des-charges/vision-board)
+  - Fonctionnalités
 - [Maquette](maquette)

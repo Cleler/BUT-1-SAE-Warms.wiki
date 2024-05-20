@@ -20,6 +20,7 @@
     * Modifier le nombre de vies
     * Modifier les munitions accordés
     * Modifier les statistiques des Power-Ups
+    * Modifier les zones d'impact et dêgats de zone des armes (pioche comprise)
 - **Power-Ups :**
   - **Max Health** : Remet la vie du Wormy à 100%.
   - **Shield** : Ajoute 25% de bouclier (initialement à 0).

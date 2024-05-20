@@ -2,7 +2,7 @@
 
 Il y a des milliards d'années, après l'extinction des dinosaures, la planète était habitée uniquement par les **Wormies**. Ces petites créatures, qui ont dû se réfugier sous terre pour survivre, étaient les seules survivantes de la grande catastrophe qui avait balayé la Terre. Au fil du temps, deux factions de Wormies émergèrent, chacune se distinguant par sa couleur unique : les **Wormies Roses** et les **Wormies Violets**.
 
-![wormies.PNG](uploads/e6e4a164fb51036af7f08533a6ca25e4/wormies.PNG)
+![wormies.PNG](uploads/831481f427c27829f35315405580f565/wormies.PNG){width=597 height=276}
 
 Une animosité profonde s'installa entre les deux groupes, alimentée par leur différence de couleur. Les Wormies Roses méprisaient les Wormies Violets pour leur teinte violette, tandis que ces derniers considéraient les Roses comme inférieurs en raison de leur couleur.
 

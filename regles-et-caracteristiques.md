@@ -3,8 +3,8 @@
 ## Caractéristiques
 
 - **Armes :**
-  - **Revolver** : 15% de dégâts par balle sur le joueur (cadence lente).
-  - **Fusil d'assaut** : 5% de dégâts par balle sur le joueur (cadence rapide).
+  - **Revolver** : 15% de dégâts par balle sur le joueur (cadence lente, munitions illimités, Contenance du chargeur : 8).
+  - **Fusil d'assaut** : 5% de dégâts par balle sur le joueur (cadence rapide, munitions illimités, Contenance du chargeur : 25).
   - **Bazooka** : 30% de dégâts par roquette sur le joueur (cadence lente et munitions limitées : 10).
   - **Pioche** : 5% de dégâts par coup sur le joueur.
   - **Grappin** : Permet de se déplacer rapidement à travers la map.
@@ -15,7 +15,7 @@
 - **Avant la partie :**
   - Choix de la faction.
   - Choix de l'adversaire : Joueur ou IA (niveau : facile, normal, difficile).
-  - Possibilité de paramétrer les règles du jeu : 
+  - Possibilité de paramétrer les règles du jeu :
     * Modifier la vie des wormy
     * Modifier le nombre de vies
     * Modifier les munitions accordés
@@ -48,9 +48,9 @@
 
 ### Début de la partie
 
-Vous lancez le jeu et arrivez dans le menu principal. Vous choisissez rapidement les Wormies Violets. Vous ajustez les paramètres du jeu, sélectionnant un niveau de l'IA "difficile" pour un défi ultime et activant des règles spéciales comme l'augmentation de la vie des Wormies. Vous êtes prêt à en découdre.
+Vous lancez le jeu et arrivez dans le menu principal. Vous choisissez rapidement les Wormies Violets. Vous ajustez les paramètres du jeu, sélectionnant un niveau de l'IA "difficile" pour un défi ultime et paramétrer la partie pour activer des règles spéciales comme l'augmentation de la vie des Wormies. Vous êtes prêt à en découdre.
 
-# Phase 1 : Exploration et Récolte
+# Phase 1 : Exploration
 
 La partie commence, et vous vous retrouvez au milieu de rien sous terre.Très vite, vous découvrez un Power-Up "Max Health" derrière une colonne de roche indestructible. Vous décidez de camper à proximité pour bénéficier d’un avantage stratégique.
 

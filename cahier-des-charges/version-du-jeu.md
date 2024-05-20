@@ -1,1 +1,1 @@
-![Version](uploads/3ae304e4f3ab24712c9c935f6982e78d/Version.png)
+![Capture_d_écran_2024-05-20_184945](uploads/6c2984542b0d4ad4ee82653ca649b882/Capture_d_écran_2024-05-20_184945.png)

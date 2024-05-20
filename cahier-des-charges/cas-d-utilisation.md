@@ -1,1 +1,1 @@
-![Capture_d_écran_2024-05-20_185144](uploads/d6ee837d58a9b65d038b3459b1321057/Capture_d_écran_2024-05-20_185144.png)
+![Capture_d_écran_2024-05-20_185220](uploads/f4a18f27c6fa55f8b66a9b6ab3b1704e/Capture_d_écran_2024-05-20_185220.png)

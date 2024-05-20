@@ -1,1 +1,1 @@
-![Personnas](uploads/2ce97cad8cec3955ccd93e2373efa74e/Personnas.png)
+![image.png](uploads/e0e10ace851982de310033978c06ab5f/image.png)

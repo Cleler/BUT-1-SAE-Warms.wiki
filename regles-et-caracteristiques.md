@@ -13,8 +13,8 @@
   - Possibilité de reconstruire le terrain avec la pioche.
   - Groupe de rochers indestructibles qui peuvent servir de protection.
 - **Avant la partie :**
+  - 2 joueurs
   - Choix de la faction.
-  - Choix de l'adversaire : Joueur ou IA (niveau : facile, normal, difficile).
   - Possibilité de paramétrer les règles du jeu :
     * Modifier la vie des wormy
     * Modifier le nombre de vies

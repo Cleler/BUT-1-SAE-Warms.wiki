@@ -97,3 +97,14 @@ Permet au joueur de viser
 -  Système de visée : cercle autour du joueur invisible, sur lequel se trouve le viseur
 ### Contraintes
 - Doit pouvoir se déplacer et viser en même temps
+
+## 10. Map
+### Description
+Création de la map en Pixel Art
+### Spécifications
+- Map adapter à la taille de l'écran
+- Tiles de ... pixels
+
+### Contraintes
+- Tiles optimiser même lors de la destruction
+

@@ -1,110 +1,156 @@
-# Cahier des charges fin semaine 1
+# Cahier des charges (fin de la semaine 1)
 
 tiles = groupe de pixels
 
-## 1. Détruire du terrain (Pioche)
+## 1\. Détruire du terrain (Pioche)
+
 ### Description
+
 Permet au joueur de détruire le terrain en utilisant une pioche.
+
 ### Spécifications
+
 - radius de 1,5 fois le wormie
 - Zone de diamètre de 1,5 fois la taille du wormie à partir de la zone d'impact la plus proche du joueur
+
 ### Contraintes
+
 - Doit avoir la pioche en main
 
+## 2\. Se Déplacer
 
-
-## 2. Se Déplacer
 ### Description
+
 Permet au joueur de se déplacer horizontalement et verticalement.
+
 ### Spécifications
+
 - Contrôle à la manette (joystick gauche)
 - Animation de marche/saut
 - Gestion des collisions avec les obstacles et le terrain.
 - Possibilité de se déplacer en l'air
+
 ### Contraintes
+
 - Doit être arrêter par les collisions
 
+## 3\. Chuter/gravité
 
-
-
-## 3. Chuter/gravité
 ### Description
+
 Gérer la chute du joueur lorsqu'il tombe d'une plateforme ou d'une hauteur.
+
 ### Spécifications
+
 - Pas de dégâts de chute
 - Peux se déplacer en l'air (mais pas re sauter)
 - Le terrain n'est pas soumis à la gravité
 
+## 4\. Apparaître / Réapparaître
 
-
-
-## 4. Apparaître / Réapparaître
 ### Description
+
 Gérer l'apparition initiale et la réapparition du joueur après la mort.
+
 ### Spécifications
+
 - Positionnement correct sur le terrain.
 - Réinitialisation des états pertinents (santé, munitions, etc.).
+
 ### Contraintes
+
 - Temps de réapparition configurable. (2sec après la mort de base)
 - Points de réapparition sécurisés. (Loin de l'ennemi, terrain creusé pour lui si besoin)
 
-## 5. Tirer : revolver
+## 5\. Tirer : revolver
+
 ### Description
+
 Permet au joueur de tirer avec un pistolet, causant des dégâts et détruire le terrain
+
 ### Spécifications
+
 - Marche avec le système de visée
 - Voir la balle se déplacer
 - Dégâts 15 hp par balles sur le joueur
-- Destruction du terrain (2*2 Tiles/ moitié de la taille du wormie)
+- Destruction du terrain (2\*2 Tiles/ moitié de la taille du wormie)
+
 ### Contraintes
+
 - Cooldown de 1,5 sec
 
+## 6\. Création du User Interface (score, barre de vie, ratio mort/élimination)
 
-## 6. Création du User Interface (score, barre de vie, ratio mort/élimination)
 ### Description
+
 Développer une interface utilisateur affichant le score, la barre de vie et le ratio mort/élimination.
+
 ### Spécifications
+
 - Affichage en temps réel des informations.
 - Positionnée en bas de l'écran en permanence ( en bas gauche/droite de l'écran)
+
 ### Contraintes
+
 - Doit être visible mais non obstruant.
 - Compatible avec toutes les résolutions d'écran. (ratio par rapport à l'écran)
 
-## 7. Menu du jeu
+## 7\. Menu du jeu
+
 ### Description
+
 Créer un menu principal pour naviguer entre les options de jeu.
+
 ### Spécifications
+
 - Options: Jouer, quitter
 - Design cohérent avec le reste du jeu. (Pixel art)
+
 ### Contraintes
+
 - Compatibilité avec les contrôles du jeu. (Manette)
 
+## 8\. Remettre du terrain
 
-## 8. Remettre du terrain
 ### Description
+
 Permettre de remettre du terrain détruit avec la pioche.
+
 ### Spécifications
+
 - Doit avoir la pioche équipée
 - Mise à jour de l'état du terrain.
+
 ### Contraintes
+
 - Cooldown de 1sec
 
-## 9. Viser
+## 9\. Viser
+
 ### Description
+
 Permet au joueur de viser
+
 ### Spécifications
+
 - Controle à la manette (joystick droite)
--  Système de visée : cercle autour du joueur invisible, sur lequel se trouve le viseur
+- Système de visée : cercle autour du joueur invisible, sur lequel se trouve le viseur
+
 ### Contraintes
+
 - Doit pouvoir se déplacer et viser en même temps
 
-## 10. Map
+## 10\. Map
+
 ### Description
+
 Création de la map en Pixel Art
+
 ### Spécifications
+
 - Map adapter à la taille de l'écran
 - Tiles de ... pixels
 
 ### Contraintes
-- Tiles optimiser même lors de la destruction
 
+- Tiles optimiser même lors de la destruction

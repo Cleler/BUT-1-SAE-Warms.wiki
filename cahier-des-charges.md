@@ -1,6 +1,4 @@
-# Cahier des charges 
-
-** Liste des fonctionnalités de la version 1 et 2 (prévue de rendre fin semaine 1) **
+# Liste des fonctionnalités de la version 1 et 2 (prévue de rendre fin semaine 1)
 
 
 ## 1\. Détruire du terrain (Pioche)

@@ -13,7 +13,6 @@
 
 - **[Cahier des Charges A SUPPRIMER](cahier-des-charges) 📋**
 - **[Version du jeu](cahier-des-charges/version-du-jeu) 🎮**
-- **[Diagrammes d'analyse](Diagrammes-analyse) 📊**
 - **[Diagrammes de Classe](Diagrammes-de-classe) 📊**
 
 

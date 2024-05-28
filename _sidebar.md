@@ -9,6 +9,11 @@
 - **[Personnas](cahier-des-charges/personnas)**
 - **[Maquette](maquette)**
 
+
+
+<details><summary>Click to expand</summary>
+
+</details>
 ## Cahier des Charges
 - [Cahier des Charges fonctionnel](cahier-des-charges)
 - [Version 1](cahier-des-charges/version1)

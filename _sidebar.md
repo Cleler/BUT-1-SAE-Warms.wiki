@@ -11,14 +11,15 @@
 
 
 
-<details><summary>Cahier des charges</summary>0
 
+## Cahier des Charges
+<details><summary>Cahier des charges fonctionnel</summary>
 - [Version 1](cahier-des-charges/version1)
 - [Version 2](cahier-des-charges/version2)
-
-
+- [Version 3](cahier-des-charges/version3)
+- [Version 4](cahier-des-charges/version4)
 </details>
-## Cahier des Charges
+
 - [Cahier des Charges fonctionnel](cahier-des-charges)
 - [Version 1](cahier-des-charges/version1)
 - [Version du jeu](cahier-des-charges/version-du-jeu)

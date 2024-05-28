@@ -154,3 +154,19 @@ Création de la map en Pixel Art
 ### Contraintes
 
 - Tiles optimiser même lors de la destruction
+
+
+## 10\. Ennemi
+
+### Description
+
+"ia" de l'ennemi
+
+### Spécifications
+
+- L'ennemi ne se déplacera pas
+- L'ennemi tirera sur le joueur si il est proche et en vue
+
+### Contraintes
+
+- L'ia à les même caractéristique que le joueur (arme, vie, hp, etc)

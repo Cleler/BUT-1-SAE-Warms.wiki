@@ -1,8 +1,7 @@
-# Cahier des charges (fin de la semaine 1)
+# Cahier des charges 
 
-tiles = groupe de pixels
+** Liste des fonctionnalités de la version 1 et 2 (prévue de rendre fin semaine 1)
 
-# **Version 1**
 
 ## 1\. Détruire du terrain (Pioche)
 

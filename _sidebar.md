@@ -18,7 +18,7 @@
 
 
 <details>
-  <summary><strong><span style="font-size: 1.2em;">Cahier des charges fonctionnel 📄</span></strong></summary>
+  <summary><strong><span style="font-size: 1.2em;">Cahier des charges fonctionnel</span></strong></summary>
   <ul>
     <li><a href="cahier-des-charges/version1">Version 1 📄</a></li>
     <li><a href="cahier-des-charges/version2">Version 2 📄</a></li>

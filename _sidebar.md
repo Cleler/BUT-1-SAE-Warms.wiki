@@ -10,13 +10,16 @@
 - **[Maquette](maquette) 🖌️**
 
 ## Cahier des Charges
-<details><summary>Cahier des charges fonctionnel 📄</summary>
-- [Version 1](version1) 📄
-- [Version 2](version2) 📄
-- [Version 3](version3) 📄
-- [Version 4](version4) 📄
+<details>
+  <summary>Cahier des charges fonctionnel 📄</summary>
+  <ul>
+    <li><a href="cahier-des-charges/version1">Version 1 📄</a></li>
+    <li><a href="cahier-des-charges/version2">Version 2 📄</a></li>
+    <li><a href="cahier-des-charges/version3">Version 3 📄</a></li>
+    <li><a href="cahier-des-charges/version4">Version 4 📄</a></li>
+  </ul>
 </details>
 
-- [Cahier des Charges fonctionnel](cahier-des-charges) 📋
+- [Cahier des Charges A SUPPRIMER](cahier-des-charges) 📋
 - [Version du jeu](cahier-des-charges/version-du-jeu) 🎮
 - [Diagrammes de Classe](Diagrammes-de-classe) 📊

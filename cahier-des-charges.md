@@ -2,16 +2,19 @@
 
 tiles = groupe de pixels
 
+# **Version 1**
+
 ## 1\. Détruire du terrain (Pioche)
 
 ### Description
 
-Permet au joueur de détruire le terrain en utilisant une pioche.
+Permet au joueur de détruire le terrain devant lui en utilisant une pioche.
 
 ### Spécifications
 
-- radius de 1,5 fois le wormie
+- radius de 1,5 fois la taille du wormie
 - Zone de diamètre de 1,5 fois la taille du wormie à partir de la zone d'impact la plus proche du joueur
+- Centre de la zone d'impact est situé à la même position que le viseur
 
 ### Contraintes
 
@@ -21,7 +24,7 @@ Permet au joueur de détruire le terrain en utilisant une pioche.
 
 ### Description
 
-Permet au joueur de se déplacer horizontalement et verticalement.
+Permet au joueur de se déplacer horizontalement et de sauter.
 
 ### Spécifications
 
@@ -62,7 +65,11 @@ Gérer l'apparition initiale et la réapparition du joueur après la mort.
 - Temps de réapparition configurable. (2sec après la mort de base)
 - Points de réapparition sécurisés. (Loin de l'ennemi, terrain creusé pour lui si besoin)
 
-## 5\. Tirer : revolver
+## 5\. Ajout de la Map
+
+# Version 2
+
+## 1\. Tirer : revolver
 
 ### Description
 
@@ -154,19 +161,3 @@ Création de la map en Pixel Art
 ### Contraintes
 
 - Tiles optimiser même lors de la destruction
-
-
-## 10\. Ennemi
-
-### Description
-
-"ia" de l'ennemi
-
-### Spécifications
-
-- L'ennemi ne se déplacera pas
-- L'ennemi tirera sur le joueur si il est proche et en vue
-
-### Contraintes
-
-- L'ia à les même caractéristique que le joueur (arme, vie, hp, etc)

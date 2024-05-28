@@ -37,8 +37,8 @@ classDiagram
     Player "1" -- "1" Pickaxe
     Game "1" -- "1" GravitySystem
 ```
-**Présentation:**
-Le diagramme de classe de la Version 1 représente la structure de base du jeu. Cette version se concentre sur les fonctionnalités de base comme le mouvement, la gravité et l'interaction avec le terrain.
+
+**Le diagramme de classe de la Version 1 représente la structure de base du jeu. Cette version se concentre sur les fonctionnalités de base comme le mouvement, la gravité et l'interaction avec le terrain.**
 
 
 # Version 2
@@ -110,7 +110,7 @@ classDiagram
 
 ```
 
-La Version 2 introduit des interactions plus détaillées et de nouveaux composants comme le HUD, le MainMenu et les Weapon. La structure du jeu est enrichie, permettant aux joueurs d'interagir avec l'environnement.
+**La Version 2 introduit des interactions plus détaillées et de nouveaux composants comme le HUD, le MainMenu et les Weapon. La structure du jeu est enrichie, permettant aux joueurs d'interagir avec l'environnement.**
 
 
 # Version 3
@@ -233,8 +233,8 @@ classDiagram
     Bazooka "1" -- "many" BazookaBullet
 ```
 
-Présentation:
-La Version 3 développe davantage la conception du jeu avec des classes et des méthodes supplémentaires. De nouveaux éléments incluent les PowerUp, le grappin et des armes spécialisées comme le Bazooka.
+
+**La Version 3 développe davantage la conception du jeu avec des classes et des méthodes supplémentaires. De nouveaux éléments incluent les PowerUp, le grappin et des armes spécialisées comme le Bazooka.**
 
 # Version 4 
 ```mermaid
@@ -358,6 +358,6 @@ classDiagram
     Settings "1" -- "1" VideoSettings
     Bazooka "1" -- "many" BazookaBullet
 ```
-Présentation:
-La Version 4 ajoute des paramètres et des options de personnalisation complètes. Cette version reflète une structure de jeu bien équilibrée et complète, et des mécaniques de jeu améliorées.
+
+**La Version 4 ajoute des paramètres et des options de personnalisation complètes. Cette version reflète une structure de jeu bien équilibrée et complète, et des mécaniques de jeu améliorées.**
 

@@ -9,3 +9,6 @@
   - [Vision Board](cahier-des-charges/vision-board)
   - [Fonctionnalités](cahier-des-charges/fonctionnalites)
 - [Maquette](maquette)
+- [Diagrammes](Diagrammes-de-classe)
+
+

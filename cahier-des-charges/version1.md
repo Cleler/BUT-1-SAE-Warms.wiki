@@ -1,6 +1,6 @@
 # Liste des fonctionnalités de la version 1
 
-### Maquette Globale : 
+### Maquette Globale :
 
 ![image.png](uploads/ce679ce63cdbbab5cbf1edff68e9f454/image.png)
 
@@ -57,23 +57,45 @@ Gérer la chute du joueur lorsqu'il tombe d'une plateforme ou d'une hauteur.
 - Peux se déplacer en l'air (mais pas re sauter)
 - Le terrain n'est pas soumis à la gravité
 
-## 4\. Apparaître / Réapparaître
+## 4\. Apparaître
 
 ### Description
 
-Gérer l'apparition initiale et la réapparition du joueur après la mort.
+Gére l'apparition initiale
 
 ### Spécifications
 
-- Positionnement correct sur le terrain.
-- Réinitialisation des états pertinents (santé, munitions, etc.).
+- Positionnement correct sur le terrain
+- Apparition aléatoire sur le terrain
+- Initialisation des états pertinents (santé, munitions, etc.).
 
 ### Contraintes
 
 - Temps de réapparition configurable. (2sec après la mort de base)
 - Points de réapparition sécurisés. (Loin de l'ennemi, terrain creusé pour lui si besoin)
 
+### Maquette
+
+![image.png](uploads/9b280bc7c42427b282e3102b859e1c71/image.png)
+
 ## 5\. Ajout de la Map
+
+### Description
+
+Crée la Map derrière 
+
+### Spécifications
+
+- Positionnement correct sur le terrain
+- Apparition aléatoire sur le terrain
+- Initialisation des états pertinents (santé, munitions, etc.).
+
+### Contraintes
+
+- Temps de réapparition configurable. (2sec après la mort de base)
+- Points de réapparition sécurisés. (Loin de l'ennemi, terrain creusé pour lui si besoin)
+
+### Maquette
 
 # Version 2
 

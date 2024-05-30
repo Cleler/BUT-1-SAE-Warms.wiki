@@ -1,4 +1,8 @@
-# Liste des fonctionnalités de la version 1 et 2 (prévue de rendre fin semaine 1)
+# Liste des fonctionnalités de la version 1
+
+### Maquette Globale : 
+
+![image.png](uploads/ce679ce63cdbbab5cbf1edff68e9f454/image.png)
 
 ## 1\. Détruire du terrain (Pioche)
 
@@ -16,6 +20,10 @@ Permet au joueur de détruire le terrain devant lui en utilisant une pioche.
 
 - Doit avoir la pioche en main
 
+### Maquette
+
+![image.png](uploads/1e518f030f4ac66989a929ad9a8a2f13/image.png)
+
 ## 2\. Se Déplacer
 
 ### Description
@@ -32,6 +40,10 @@ Permet au joueur de se déplacer horizontalement et de sauter.
 ### Contraintes
 
 - Doit être arrêter par les collisions
+
+### Maquette
+
+![image.png](uploads/b517f4e27a0a24e6ae330277307ab26f/image.png)
 
 ## 3\. Chuter/gravité
 

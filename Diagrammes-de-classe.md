@@ -31,10 +31,10 @@ class GravitySystem {
     +applyGravity(Player)
 }
 
-Game "1" -- "2" Player
-Player "1" *-- "1" Terrain : composition
-Player "1" o-- "1" Pickaxe : aggregation
-Game "1" *-- "1" GravitySystem : composition
+Game -- Player
+Player -- Terrain
+Player -- Pickaxe
+Game -- GravitySystem
 
 ```
 
@@ -42,78 +42,6 @@ Game "1" *-- "1" GravitySystem : composition
 **Le diagramme de classe de la Version 1 représente la structure de base du jeu. Cette version se concentre sur les fonctionnalités de base comme le mouvement, la gravité et l'interaction avec le terrain.**
 
 # Version 2
-```plantuml
-class Game {
-    +start()
-    +end()
-}
-
-class Player {
-    +QString name
-    +int health
-    +int lives
-    +move()
-    +jump()
-    +die()
-    +respawn()
-    +useWeapon()
-}
-
-class Weapon {
-    +QString name
-    +int damage
-    +float cooldown
-    +fire()
-}
-
-class Revolver {
-    +fire()
-}
-
-class Pickaxe {
-    +swing()
-    +destroyTerrain()
-}
-
-class Terrain {
-    +destroy()
-    +rebuild()
-}
-
-class HUD{
-    +int score
-    +int health
-    +int lives
-    +int ammo
-    +display()
-}
-
-class MainMenu{
-    +startGame()
-    +quitGame()
-    +accessSettings()
-}
-
-class GravitySystem {
-    +applyGravity(Player)
-}
-
-Game "1" -- "2" Player
-Player "1" -- "1" Terrain
-Player "1" -- "1" Pickaxe
-Player "1" -- "many" Weapon
-Weapon <|-- Revolver
-Game "1" -- "1" HUD
-Game "1" -- "1" MainMenu
-Game "1" -- "1" GravitySystem
-
-```
-
-
-**La Version 2 introduit des interactions plus détaillées et de nouveaux composants comme le HUD, le MainMenu et les Weapon. La structure du jeu est enrichie, permettant aux joueurs d'interagir avec l'environnement.**
-
-
-# Version 3
 ```plantuml
 class Game {
     +start()
@@ -172,7 +100,7 @@ class PowerUp {
     +apply()
 }
 
-class HUD{
+class HUD {
     +int score
     +int health
     +int lives
@@ -180,13 +108,13 @@ class HUD{
     +display()
 }
 
-class MainMenu{
+class MainMenu {
     +startGame()
     +quitGame()
     +accessSettings()
 }
 
-class GameSettingsMenu{
+class GameSettingsMenu {
     +adjustLife()
     +adjustLives()
     +adjustAmmo()
@@ -211,24 +139,24 @@ class BazookaBullet {
     +move()
 }
 
-Game "1" -- "2" Player
-Player "1" -- "1" Terrain
-Player "1" -- "1" Pickaxe
-Player "1" -- "many" Weapon
+Game -- Player
+Player -- Terrain
+Player -- Pickaxe
+Player -- Weapon
 Weapon <|-- Revolver
 Weapon <|-- AssaultRifle
 Weapon <|-- Bazooka
-Player "1" -- "1" GrapplingHook
-Player "many" -- "many" PowerUp
+Player -- GrapplingHook
+Player -- PowerUp
 PowerUp <|-- MaxHealth
 PowerUp <|-- Shield
 PowerUp <|-- Ammo
-Game "1" -- "1" HUD
-Game "1" -- "1" MainMenu
-Game "1" -- "1" GameSettingsMenu
-Game "1" -- "1" GravitySystem
-GameSettingsMenu "1" -- "1" GameSettings
-Bazooka "1" -- "many" BazookaBullet
+Game -- HUD
+Game -- MainMenu
+Game -- GameSettingsMenu
+Game -- GravitySystem
+GameSettingsMenu -- GameSettings
+Bazooka -- BazookaBullet
 
 ```
 
@@ -294,7 +222,7 @@ class PowerUp {
     +apply()
 }
 
-class HUD{
+class HUD {
     +int score
     +int health
     +int lives
@@ -302,13 +230,13 @@ class HUD{
     +display()
 }
 
-class MainMenu{
+class MainMenu {
     +startGame()
     +quitGame()
     +accessSettings()
 }
 
-class GameSettingsMenu{
+class GameSettingsMenu {
     +adjustLife()
     +adjustLives()
     +adjustAmmo()
@@ -333,24 +261,24 @@ class BazookaBullet {
     +move()
 }
 
-Game "1" -- "2" Player
-Player "1" -- "1" Terrain
-Player "1" -- "1" Pickaxe
-Player "1" -- "many" Weapon
+Game -- Player
+Player -- Terrain
+Player -- Pickaxe
+Player -- Weapon
 Weapon <|-- Revolver
 Weapon <|-- AssaultRifle
 Weapon <|-- Bazooka
-Player "1" -- "1" GrapplingHook
-Player "many" -- "many" PowerUp
+Player -- GrapplingHook
+Player -- PowerUp
 PowerUp <|-- MaxHealth
 PowerUp <|-- Shield
 PowerUp <|-- Ammo
-Game "1" -- "1" HUD
-Game "1" -- "1" MainMenu
-Game "1" -- "1" GameSettingsMenu
-Game "1" -- "1" GravitySystem
-GameSettingsMenu "1" -- "1" GameSettings
-Bazooka "1" -- "many" BazookaBullet
+Game -- HUD
+Game -- MainMenu
+Game -- GameSettingsMenu
+Game -- GravitySystem
+GameSettingsMenu -- GameSettings
+Bazooka -- BazookaBullet
 
 ```
 

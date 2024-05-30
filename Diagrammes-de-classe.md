@@ -112,249 +112,244 @@ Game "1" -- "1" GravitySystem
 
 
 # Version 3
-```mermaid
-classDiagram
-    class Game {
-        +start()
-        +end()
-    }
+```plantuml
+class Game {
+    +start()
+    +end()
+}
 
-    class Player {
-        +QString name
-        +int health
-        +int lives
-        +move()
-        +jump()
-        +die()
-        +respawn()
-        +useWeapon()
-    }
+class Player {
+    +QString name
+    +int health
+    +int lives
+    +move()
+    +jump()
+    +die()
+    +respawn()
+    +useWeapon()
+}
 
-    class Weapon {
-        +QString name
-        +int damage
-        +float cooldown
-        +fire()
-    }
+class Weapon {
+    +QString name
+    +int damage
+    +float cooldown
+    +fire()
+}
 
-    class Revolver {
-        +fire()
-    }
+class Revolver {
+    +fire()
+}
 
-    class AssaultRifle {
-        +fire()
-    }
+class AssaultRifle {
+    +fire()
+}
 
-    class Bazooka {
-        +int ammo
-        +fire()
-        +reload()
-    }
+class Bazooka {
+    +int ammo
+    +fire()
+    +reload()
+}
 
-    class Pickaxe {
-        +swing()
-        +destroyTerrain()
-        +repairTerrain()
-    }
+class Pickaxe {
+    +swing()
+    +destroyTerrain()
+    +repairTerrain()
+}
 
-    class GrapplingHook {
-        +grapple()
-    }
+class GrapplingHook {
+    +grapple()
+}
 
-    class Terrain {
-        +destroy()
-        +rebuild()
-    }
+class Terrain {
+    +destroy()
+    +rebuild()
+}
 
-    class PowerUp {
-        +QString type
-        +apply()
-    }
+class PowerUp {
+    +QString type
+    +apply()
+}
 
+class HUD{
+    +int score
+    +int health
+    +int lives
+    +int ammo
+    +display()
+}
 
-    class HUD{
-        +int score
-        +int health
-        +int lives
-        +int ammo
-        +display()
-    }
+class MainMenu{
+    +startGame()
+    +quitGame()
+    +accessSettings()
+}
 
-    class MainMenu{
-        +startGame()
-        +quitGame()
-        +accessSettings()
-    }
+class GameSettingsMenu{
+    +adjustLife()
+    +adjustLives()
+    +adjustAmmo()
+    +adjustPowerUpStats()
+    +adjustImpactZones()
+}
 
-    class GameSettingsMenu{
-        +adjustLife()
-        +adjustLives()
-        +adjustAmmo()
-        +adjustPowerUpStats()
-        +adjustImpactZones()
-    }
+class GameSettings {
+    +int wormLife
+    +int numLives
+    +int ammo
+    +adjustSettings()
+}
 
-    class GameSettings {
-        +int wormLife
-        +int numLives
-        +int ammo
-        +adjustSettings()
-    }
+class GravitySystem {
+    +applyGravity(Player)
+    +applyGravity(BazookaBullet)
+}
 
-    class GravitySystem {
-        +applyGravity(Player)
-        +applyGravity(BazookaBullet)
-    }
+class BazookaBullet {
+    +int damage
+    +move()
+}
 
-    class BazookaBullet {
-        +int damage
-        +move()
-    }
+Game "1" -- "2" Player
+Player "1" -- "1" Terrain
+Player "1" -- "1" Pickaxe
+Player "1" -- "many" Weapon
+Weapon <|-- Revolver
+Weapon <|-- AssaultRifle
+Weapon <|-- Bazooka
+Player "1" -- "1" GrapplingHook
+Player "many" -- "many" PowerUp
+PowerUp <|-- MaxHealth
+PowerUp <|-- Shield
+PowerUp <|-- Ammo
+Game "1" -- "1" HUD
+Game "1" -- "1" MainMenu
+Game "1" -- "1" GameSettingsMenu
+Game "1" -- "1" GravitySystem
+GameSettingsMenu "1" -- "1" GameSettings
+Bazooka "1" -- "many" BazookaBullet
 
-    Game "1" -- "2" Player
-    Player "1" -- "1" Terrain
-    Player "1" -- "1" Pickaxe
-    Player "1" -- "many" Weapon
-    Weapon <|-- Revolver
-    Weapon <|-- AssaultRifle
-    Weapon <|-- Bazooka
-    Player "1" -- "1" GrapplingHook
-    Player "many" -- "many" PowerUp
-    PowerUp <|-- MaxHealth
-    PowerUp <|-- Shield
-    PowerUp <|-- Ammo
-    Game "1" -- "1" HUD
-    Game "1" -- "1" MainMenu
-    Game "1" -- "1" GameSettingsMenu
-    Game "1" -- "1" GravitySystem
-    GameSettingsMenu "1" -- "1" GameSettings
-    Bazooka "1" -- "many" BazookaBullet
 ```
 
 
 **La Version 3 développe davantage la conception du jeu avec des classes et des méthodes supplémentaires. De nouveaux éléments incluent les PowerUp, le grappin et des armes spécialisées comme le Bazooka.**
 
 # Version 4 
-```mermaid
-classDiagram
-    class Game {
-        +start()
-        +end()
-    }
+```plantuml
+class Game {
+    +start()
+    +end()
+}
 
-    class Player {
-        +QString name
-        +int health
-        +int lives
-        +move()
-        +jump()
-        +die()
-        +respawn()
-        +useWeapon()
-    }
+class Player {
+    +QString name
+    +int health
+    +int lives
+    +move()
+    +jump()
+    +die()
+    +respawn()
+    +useWeapon()
+}
 
-    class Weapon {
-        +QString name
-        +int damage
-        +float cooldown
-        +fire()
-    }
+class Weapon {
+    +QString name
+    +int damage
+    +float cooldown
+    +fire()
+}
 
-    class Revolver {
-        +fire()
-    }
+class Revolver {
+    +fire()
+}
 
-    class AssaultRifle {
-        +fire()
-    }
+class AssaultRifle {
+    +fire()
+}
 
-    class Bazooka {
-        +int ammo
-        +fire()
-        +reload()
-    }
+class Bazooka {
+    +int ammo
+    +fire()
+    +reload()
+}
 
-    class Pickaxe {
-        +swing()
-        +destroyTerrain()
-        +repairTerrain()
-    }
+class Pickaxe {
+    +swing()
+    +destroyTerrain()
+    +repairTerrain()
+}
 
-    class GrapplingHook {
-        +grapple()
-    }
+class GrapplingHook {
+    +grapple()
+}
 
-    class Terrain {
-        +destroy()
-        +rebuild()
-    }
+class Terrain {
+    +destroy()
+    +rebuild()
+}
 
-    class HUD{
-        +int score
-        +int health
-        +int lives
-        +int ammo
-        +display()
-    }
+class PowerUp {
+    +QString type
+    +apply()
+}
 
-    class MainMenu{
-        +startGame()
-        +quitGame()
-        +accessSettings()
-    }
+class HUD{
+    +int score
+    +int health
+    +int lives
+    +int ammo
+    +display()
+}
 
-    class GameSettingsMenu{
-        +adjustLife()
-        +adjustLives()
-        +adjustAmmo()
-        +adjustPowerUpStats()
-        +adjustImpactZones()
-    }
+class MainMenu{
+    +startGame()
+    +quitGame()
+    +accessSettings()
+}
 
-    class AudioSettings {
-        +int volume
-        +bool mute
-        +adjustVolume()
-        +toggleMute()
-    }
+class GameSettingsMenu{
+    +adjustLife()
+    +adjustLives()
+    +adjustAmmo()
+    +adjustPowerUpStats()
+    +adjustImpactZones()
+}
 
-    class VideoSettings {
-        +QString resolution
-        +QString graphicsQuality
-        +adjustResolution()
-        +adjustGraphicsQuality()
-    }
+class GameSettings {
+    +int wormLife
+    +int numLives
+    +int ammo
+    +adjustSettings()
+}
 
-    class GravitySystem {
-        +applyGravity(Player)
-        +applyGravity(BazookaBullet)
-    }
+class GravitySystem {
+    +applyGravity(Player)
+    +applyGravity(BazookaBullet)
+}
 
-    class BazookaBullet {
-        +int damage
-        +move()
-    }
+class BazookaBullet {
+    +int damage
+    +move()
+}
 
-    Game "1" -- "2" Player
-    Player "1" -- "1" Terrain
-    Player "1" -- "1" Pickaxe
-    Player "1" -- "many" Weapon
-    Weapon <|-- Revolver
-    Weapon <|-- AssaultRifle
-    Weapon <|-- Bazooka
-    Player "1" -- "1" GrapplingHook
-    Player "many" -- "many" PowerUp
-    PowerUp <|-- MaxHealth
-    PowerUp <|-- Shield
-    PowerUp <|-- Ammo
-    Game "1" -- "1" HUD
-    Game "1" -- "1" MainMenu
-    Game "1" -- "1" GameSettingsMenu
-    Game "1" -- "1" GravitySystem
-    MainMenu "1" -- "1" Settings
-    Settings "1" -- "1" AudioSettings
-    Settings "1" -- "1" VideoSettings
-    Bazooka "1" -- "many" BazookaBullet
+Game "1" -- "2" Player
+Player "1" -- "1" Terrain
+Player "1" -- "1" Pickaxe
+Player "1" -- "many" Weapon
+Weapon <|-- Revolver
+Weapon <|-- AssaultRifle
+Weapon <|-- Bazooka
+Player "1" -- "1" GrapplingHook
+Player "many" -- "many" PowerUp
+PowerUp <|-- MaxHealth
+PowerUp <|-- Shield
+PowerUp <|-- Ammo
+Game "1" -- "1" HUD
+Game "1" -- "1" MainMenu
+Game "1" -- "1" GameSettingsMenu
+Game "1" -- "1" GravitySystem
+GameSettingsMenu "1" -- "1" GameSettings
+Bazooka "1" -- "many" BazookaBullet
+
 ```
 
 **La Version 4 ajoute des paramètres et des options de personnalisation complètes. Cette version reflète une structure de jeu bien équilibrée et complète, et des mécaniques de jeu améliorées.**

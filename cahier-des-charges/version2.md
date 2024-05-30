@@ -8,18 +8,22 @@ Permet au joueur de tirer avec un revolver (pistolet), causant des dégâts et p
 
 ### Spécifications
 
-- Marche avec le système de visée
+- Fonctionne avec le système de visée
 - Voir la balle se déplacer
-- Dégâts 15 hp par balles sur le joueur
-- Destruction du terrain (2\*2 Tiles/ moitié de la taille du wormie)
+- Dégâts à l'impact sur le joueur adverse : 15 hp par balles sur le joueur
+- Munitions illimités
+- Destruction du terrain : 2\*2 Tiles / moitié de la taille du wormie
 
 ### Contraintes
 
-- Cooldown de 1,5 sec
+- Cadence lente : Cooldown de 1,5 sec
+- Contenance du chargeur : 8 balles
 
 ### Maquette
 
-## 6\. Création du User Interface (score, barre de vie, ratio mort/élimination)
+![image.png](uploads/677002f6be76dc90601f554cbdfa75ae/image.png)
+
+## 2\. Création du User Interface (score, barre de vie, ratio mort/élimination)
 
 ### Description
 

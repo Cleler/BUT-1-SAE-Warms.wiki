@@ -23,4 +23,4 @@
 
   ![image.png](uploads/094c6b61ecda6425fcb090e06be88d1f/image.png)
 
-  [Page suivante](cahier-des-charges/cas)
+  [Page suivante](cahier-des-charges/cas-d-utilisation)

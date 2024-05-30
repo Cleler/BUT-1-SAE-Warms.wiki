@@ -70,34 +70,14 @@ class Revolver {
     +fire()
 }
 
-class AssaultRifle {
-    +fire()
-}
-
-class Bazooka {
-    +int ammo
-    +fire()
-    +reload()
-}
-
 class Pickaxe {
     +swing()
     +destroyTerrain()
-    +repairTerrain()
-}
-
-class GrapplingHook {
-    +grapple()
 }
 
 class Terrain {
     +destroy()
     +rebuild()
-}
-
-class PowerUp {
-    +QString type
-    +apply()
 }
 
 class HUD {
@@ -114,29 +94,8 @@ class MainMenu {
     +accessSettings()
 }
 
-class GameSettingsMenu {
-    +adjustLife()
-    +adjustLives()
-    +adjustAmmo()
-    +adjustPowerUpStats()
-    +adjustImpactZones()
-}
-
-class GameSettings {
-    +int wormLife
-    +int numLives
-    +int ammo
-    +adjustSettings()
-}
-
 class GravitySystem {
     +applyGravity(Player)
-    +applyGravity(BazookaBullet)
-}
-
-class BazookaBullet {
-    +int damage
-    +move()
 }
 
 Game -- Player
@@ -144,19 +103,10 @@ Player -- Terrain
 Player -- Pickaxe
 Player -- Weapon
 Weapon <|-- Revolver
-Weapon <|-- AssaultRifle
-Weapon <|-- Bazooka
-Player -- GrapplingHook
-Player -- PowerUp
-PowerUp <|-- MaxHealth
-PowerUp <|-- Shield
-PowerUp <|-- Ammo
 Game -- HUD
 Game -- MainMenu
-Game -- GameSettingsMenu
 Game -- GravitySystem
-GameSettingsMenu -- GameSettings
-Bazooka -- BazookaBullet
+
 
 ```
 **La Version 2 introduit des interactions plus détaillées et de nouveaux composants comme le HUD, le MainMenu et les Weapon. La structure du jeu est enrichie, permettant aux joueurs d'interagir avec l'environnement.**

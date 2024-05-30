@@ -36,11 +36,11 @@ Player "1" -- "1" Terrain
 Player "1" -- "1" Pickaxe
 Game "1" -- "1" GravitySystem
 ```
-# Version 2
+
 
 **Le diagramme de classe de la Version 1 représente la structure de base du jeu. Cette version se concentre sur les fonctionnalités de base comme le mouvement, la gravité et l'interaction avec le terrain.**
 
-
+# Version 2
 ```plantuml
 class Game {
     +start()

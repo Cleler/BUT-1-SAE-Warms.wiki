@@ -32,9 +32,10 @@ class GravitySystem {
 }
 
 Game "1" -- "2" Player
-Player "1" -- "1" Terrain
-Player "1" -- "1" Pickaxe
-Game "1" -- "1" GravitySystem
+Player "1" *-- "1" Terrain : composition
+Player "1" o-- "1" Pickaxe : aggregation
+Game "1" *-- "1" GravitySystem : composition
+
 ```
 
 

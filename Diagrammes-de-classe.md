@@ -1,112 +1,110 @@
 # Version 1
 
-```mermaid
-classDiagram
-    class Game {
-        +start()
-        +end()
-    }
+```plantuml
+class Game {
+    +start()
+    +end()
+}
 
-    class Player {
-        +QString name
-        +int health
-        +int lives
-        +move()
-        +jump()
-        +die()
-        +respawn()
-        +useWeapon
-    }
+class Player {
+    +QString name
+    +int health
+    +int lives
+    +move()
+    +jump()
+    +die()
+    +respawn()
+    +useWeapon()
+}
 
-    class Pickaxe {
-        +swing()
-        +repair()
-    }
+class Pickaxe {
+    +swing()
+    +repair()
+}
 
-    class Terrain {
-        +destroy()
-        +rebuild()
-    }
+class Terrain {
+    +destroy()
+    +rebuild()
+}
 
-    class GravitySystem {
-        +applyGravity(Player)
-    }
+class GravitySystem {
+    +applyGravity(Player)
+}
 
-    Game "1" -- "2" Player
-    Player "1" -- "1" Terrain
-    Player "1" -- "1" Pickaxe
-    Game "1" -- "1" GravitySystem
+Game "1" -- "2" Player
+Player "1" -- "1" Terrain
+Player "1" -- "1" Pickaxe
+Game "1" -- "1" GravitySystem
 ```
+
 
 **Le diagramme de classe de la Version 1 représente la structure de base du jeu. Cette version se concentre sur les fonctionnalités de base comme le mouvement, la gravité et l'interaction avec le terrain.**
 
 
-# Version 2
-```mermaid
-classDiagram
-    class Game {
-        +start()
-        +end()
-    }
+```plantuml
+class Game {
+    +start()
+    +end()
+}
 
-    class Player {
-        +QString name
-        +int health
-        +int lives
-        +move()
-        +jump()
-        +die()
-        +respawn()
-        +useWeapon()
-    }
+class Player {
+    +QString name
+    +int health
+    +int lives
+    +move()
+    +jump()
+    +die()
+    +respawn()
+    +useWeapon()
+}
 
-    class Weapon {
-        +QString name
-        +int damage
-        +float cooldown
-        +fire()
-    }
+class Weapon {
+    +QString name
+    +int damage
+    +float cooldown
+    +fire()
+}
 
-    class Revolver {
-        +fire()
-    }
+class Revolver {
+    +fire()
+}
 
-    class Pickaxe {
-        +swing()
-        +destroyTerrain()
-    }
+class Pickaxe {
+    +swing()
+    +destroyTerrain()
+}
 
-    class Terrain {
-        +destroy()
-        +rebuild()
-    }
+class Terrain {
+    +destroy()
+    +rebuild()
+}
 
-    class HUD{
-        +int score
-        +int health
-        +int lives
-        +int ammo
-        +display()
-    }
+class HUD{
+    +int score
+    +int health
+    +int lives
+    +int ammo
+    +display()
+}
 
-    class MainMenu{
-        +startGame()
-        +quitGame()
-        +accessSettings()
-    }
+class MainMenu{
+    +startGame()
+    +quitGame()
+    +accessSettings()
+}
 
-    class GravitySystem {
-        +applyGravity(Player)
-    }
+class GravitySystem {
+    +applyGravity(Player)
+}
 
-    Game "1" -- "2" Player
-    Player "1" -- "1" Terrain
-    Player "1" -- "1" Pickaxe
-    Player "1" -- "many" Weapon
-    Weapon <|-- Revolver
-    Game "1" -- "1" HUD
-    Game "1" -- "1" MainMenu
-    Game "1" -- "1" GravitySystem
+Game "1" -- "2" Player
+Player "1" -- "1" Terrain
+Player "1" -- "1" Pickaxe
+Player "1" -- "many" Weapon
+Weapon <|-- Revolver
+Game "1" -- "1" HUD
+Game "1" -- "1" MainMenu
+Game "1" -- "1" GravitySystem
 
 ```
 

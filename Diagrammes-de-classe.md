@@ -107,7 +107,7 @@ Game "1" -- "1" MainMenu
 Game "1" -- "1" GravitySystem
 
 ```
-
+# Version 2
 **La Version 2 introduit des interactions plus détaillées et de nouveaux composants comme le HUD, le MainMenu et les Weapon. La structure du jeu est enrichie, permettant aux joueurs d'interagir avec l'environnement.**
 
 

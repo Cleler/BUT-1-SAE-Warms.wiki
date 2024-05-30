@@ -6,4 +6,4 @@
 
 Ce choix de gameplay apporte une dynamique plus rapide et intense, avec un stress constant qui pousse les joueurs à prendre des décisions rapides et efficaces.
 
-![image.png](uploads/d5432c793e19570c54d95e6f853b965c/image.png)
+![image.png](uploads/d5432c793e19570c54d95e6f853b965c/image.png)                                                                                                                                                                                                     [Page suivante](presentation)

@@ -71,4 +71,4 @@ Finalement, vous voyez une ouverture. Vous chargez en avant, tirant une série d
 
 Le champ de bataille retombe dans un silence assourdissant. Seul le bruit du vent soufflant à travers les débris se fait entendre. Vous avez triomphé dans cette bataille acharnée, défendant avec succès l'honneur des Wormies Violets. Vous célébrez votre victoire, sachant que votre courage et votre habileté ont assuré la survie de votre espèce dans ce monde post-apocalyptique.
 
-[Page suivante](vision-board)
+[Page suivante](vision board)

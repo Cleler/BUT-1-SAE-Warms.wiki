@@ -36,7 +36,7 @@ Player "1" -- "1" Terrain
 Player "1" -- "1" Pickaxe
 Game "1" -- "1" GravitySystem
 ```
-
+# Version 2
 
 **Le diagramme de classe de la Version 1 représente la structure de base du jeu. Cette version se concentre sur les fonctionnalités de base comme le mouvement, la gravité et l'interaction avec le terrain.**
 
@@ -107,7 +107,8 @@ Game "1" -- "1" MainMenu
 Game "1" -- "1" GravitySystem
 
 ```
-# Version 2
+
+
 **La Version 2 introduit des interactions plus détaillées et de nouveaux composants comme le HUD, le MainMenu et les Weapon. La structure du jeu est enrichie, permettant aux joueurs d'interagir avec l'environnement.**
 
 

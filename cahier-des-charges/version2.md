@@ -83,32 +83,37 @@ Permettre de remettre du terrain détruit avec la pioche.
 
 ![image.png](uploads/a78698f8b0c15edc99276e8b94df63e3/image.png)
 
-## 9\. Viser
+## 5\. Mourir / Réapparaître
 
 ### Description
 
-Permet au joueur de viser
+Possibilité de mourir sous les coups de feu et de réapparaître tant qu'il te reste des vies
 
 ### Spécifications
 
-- Controle à la manette (joystick droite)
-- Système de visée : cercle autour du joueur invisible, sur lequel se trouve le viseur
+- Vie à 0 = Mort
+  * Animation de disparition
+- Réapparition
+  * A une certaine distance du joueur adverse : 
+    * Position x : Au moins la moitié de la longueur du terrain de distance entre les adversaires
+    * Position y : Au moins la moitié de la hauteur du terrain de distance entre les adversaires (ne comprend pas la hauteur des interfaces de stats = Impossibilité d'apparaitre dans le trou entre les interfaces de stats) 
 
 ### Contraintes
 
-- Doit pouvoir se déplacer et viser en même temps
+- Il doit rester des vies pour réapparaître
 
-## 10\. Map
+## 6\. Ajout d'un mannequin immobile
 
 ### Description
 
-Création de la map en Pixel Art
+Ajout d'un mannequin immobile pour tester les fonctionnalités
 
 ### Spécifications
 
-- Map adapter à la taille de l'écran
-- Tiles de ... pixels
+- Immobile
+- Tire en continu avec la seule arme disponible (le révolver)
+- Vise automatiquement le joueur contrôlé
 
 ### Contraintes
 
-- Tiles optimiser même lors de la destruction
+- Ne peut pas bouger et n'est pas contrôlé à l'aide d'une manette

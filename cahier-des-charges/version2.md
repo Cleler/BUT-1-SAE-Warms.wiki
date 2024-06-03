@@ -32,14 +32,19 @@ Développer une interface utilisateur affichant le score, la barre de vie et le 
 ### Spécifications
 
 - Affichage en temps réel des informations.
-- Positionnée en bas de l'écran en permanence ( en bas gauche/droite de l'écran)
+- Positionnée en bas de l'écran en permanence (en bas gauche/droite de l'écran)
+- Inclus dans les couches de terrains (couche à part pour ça : impossible à acccéder pour le joueur et les balles)
 
 ### Contraintes
 
 - Doit être visible mais non obstruant.
 - Compatible avec toutes les résolutions d'écran. (ratio par rapport à l'écran)
 
-## 7\. Menu du jeu
+### Maquette
+
+![image.png](uploads/cc6cc0453fa8e4c43a94aaec25c36423/image.png)
+
+## 3\. Menu du jeu
 
 ### Description
 
@@ -47,14 +52,18 @@ Créer un menu principal pour naviguer entre les options de jeu.
 
 ### Spécifications
 
-- Options: Jouer, quitter
-- Design cohérent avec le reste du jeu. (Pixel art)
+- Options: Jouer, Quitter
+- Design cohérent avec le reste du jeu. (Pixel art). Correspond à la maquette
 
 ### Contraintes
 
-- Compatibilité avec les contrôles du jeu. (Manette)
+- Compatibilité avec les contrôles du jeu. (Manette pour se déplacer dans le menu : Joystick ou flèche directionnelle)
 
-## 8\. Remettre du terrain
+### Maquette
+
+![image.png](uploads/ef7e911043d36d8155305049ec9f7507/image.png)
+
+## 4\. Remettre du terrain
 
 ### Description
 
@@ -62,12 +71,17 @@ Permettre de remettre du terrain détruit avec la pioche.
 
 ### Spécifications
 
-- Doit avoir la pioche équipée
 - Mise à jour de l'état du terrain.
+- Même zone d'impact que pour enlever du terrain
 
 ### Contraintes
 
-- Cooldown de 1sec
+- Doit avoir la pioche équipée
+- Cooldown de 1sec (pour tout de même être vulnérable face aux tirs)
+
+### Maquette
+
+![image.png](uploads/a78698f8b0c15edc99276e8b94df63e3/image.png)
 
 ## 9\. Viser
 

@@ -66,7 +66,7 @@ Gére l'apparition initiale
 ### Spécifications
 
 - Positionnement correct sur le terrain
-- Apparition aléatoire sur le terrain
+- Apparition définis sur le terrain
 - Initialisation des états pertinents (santé, munitions, etc.).
 
 ### Contraintes

@@ -11,7 +11,6 @@
 
 ## Cahier des Charges
 
-- **[Version du jeu](cahier-des-charges/version-du-jeu) 🎮**
 - **[Diagrammes de Classe](Diagrammes-de-classe) 📊**
 
 

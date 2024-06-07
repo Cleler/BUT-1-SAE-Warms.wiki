@@ -116,3 +116,18 @@ Ajout d'un mannequin immobile pour tester les fonctionnalités
 ### Contraintes
 
 - Ne peut pas bouger et n'est pas contrôlé à l'aide d'une manette
+
+## 7\. Viser
+
+### Description
+
+Permet au joueur de viser
+
+### Spécifications
+
+- à la souris pour l'instant
+- Même système de visée pour toutes les armes et la pioche
+
+### Contraintes
+
+- Doit pouvoir se déplacer et viser en même temps

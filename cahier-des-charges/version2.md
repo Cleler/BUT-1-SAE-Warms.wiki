@@ -116,14 +116,3 @@ Ajout d'un mannequin immobile pour tester les fonctionnalités
 ### Contraintes
 
 - Ne peut pas bouger et n'est pas contrôlé à l'aide d'une manette
-
-## 7\. Ajout d'un ennemi (le deuxième joueur)
-
-### Description
-
-Gére l'apparition du deuxième joueur 
-
-### Spécifications
-
-* Positionnement correct sur le terrain
-* Apparition definis

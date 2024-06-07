@@ -16,8 +16,7 @@ Permet au joueur de tirer avec un revolver (pistolet), causant des dégâts et p
 
 ### Contraintes
 
-- Cadence lente : Cooldown de 1,5 sec
-- Contenance du chargeur : 8 balles
+- Cadence lente : Cooldown de 100 ms
 
 ### Maquette
 

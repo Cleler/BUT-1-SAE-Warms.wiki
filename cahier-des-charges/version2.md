@@ -1,4 +1,4 @@
-##Liste des fonctionnalités de la version 2
+### Liste des fonctionnalités de la version 2
 
 ## 1\. Tirer : Revolver
 

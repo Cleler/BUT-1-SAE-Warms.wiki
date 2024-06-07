@@ -12,7 +12,7 @@
 ## Cahier des Charges
 
 - **[Diagrammes de Classe](Diagrammes-de-classe) 📊**
-- ** <details>
+- <details>
   <summary><strong><span style="font-size: 1.2em;">Cahier des charges fonctionnel</span></strong></summary>
   <ul>
     <li><a href="cahier-des-charges/version1">Version 1 📄</a></li>
@@ -20,6 +20,6 @@
     <li><a href="cahier-des-charges/version3">Version 3 📄</a></li>
     <li><a href="cahier-des-charges/version4">Version 4 📄</a></li>
   </ul>
-</details> **
+</details> 
 
 

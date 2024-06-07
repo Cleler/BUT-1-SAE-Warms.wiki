@@ -127,19 +127,3 @@ Gére l'apparition du deuxième joueur
 
 * Positionnement correct sur le terrain
 * Apparition definis
-
-## 8\. User interface (barre de vie, ratio, munitions...)
-
-### Description
-
-Développer une interface utilisateur affichant le score, la barre de vie et le ratio mort/élimination.
-
-### Spécifications
-
-* Affichage en temps réel des informations.
-* Positionnée en bas de l'écran en permanence ( en bas gauche/droite de l'écran)
-
-### Contraintes
-
-* Doit être visible mais non obstruant.
-* Compatible avec toutes les résolutions d'écran. (ratio par rapport à l'écran)

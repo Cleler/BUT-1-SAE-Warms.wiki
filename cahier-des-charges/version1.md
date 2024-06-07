@@ -32,7 +32,7 @@ Permet au joueur de se déplacer horizontalement et de sauter.
 
 ### Spécifications
 
-- Contrôle à la manette (joystick gauche)
+- Au clavier, Q, Z, D
 - Animation de marche/saut
 - Gestion des collisions avec les obstacles et le terrain.
 - Possibilité de se déplacer en l'air

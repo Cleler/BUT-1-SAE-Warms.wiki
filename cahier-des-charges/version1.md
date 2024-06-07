@@ -99,24 +99,9 @@ Permet au joueur de viser
 
 ### Spécifications
 
-- Controle à la manette (joystick droite)
-- Système de visée : cercle invisible autour du joueur, sur lequel se déplace le viseur
+- à la souris pour l'instant
 - Même système de visée pour toutes les armes et la pioche
 
 ### Contraintes
 
 - Doit pouvoir se déplacer et viser en même temps
-
-## 7\. Gestion des manettes
-
-### Description
-
-Permet au joueur d'utiliser les touches et joysticks d'une manette Xbox pour jouer 
-
-### Spécifications
-
-- Controle à la manette : 
-  * Joystick gauche : Se déplacer
-  * Joystick droit : Viser
-  * Gachêtte droite : Tirer / Creuser
-  * Touche : Sauter

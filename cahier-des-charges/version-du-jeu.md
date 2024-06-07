@@ -1,1 +1,0 @@
-![image.png](uploads/14725e5caf7fa22b0588323b70aa7251/image.png)

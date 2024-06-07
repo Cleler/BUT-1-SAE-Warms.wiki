@@ -12,9 +12,10 @@ Permet au joueur de détruire le terrain devant lui en utilisant une pioche.
 
 ### Spécifications
 
-- radius de 1,5 fois la taille du wormie
-- Zone de diamètre de 1,5 fois la taille du wormie à partir de la zone d'impact la plus proche du joueur
+- radius de 2 fois la taille du wormie
+- Zone de diamètre de 2 fois la taille du wormie à partir de la zone d'impact la plus proche du joueur
 - Centre de la zone d'impact est situé à la même position que le viseur
+- Cooldown de 150ms
 
 ### Contraintes
 

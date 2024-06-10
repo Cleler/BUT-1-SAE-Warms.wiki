@@ -59,7 +59,7 @@ Améliore le HUD pour afficher la barre de bouclier (initialisé à 0) et le nom
 
 ![image.png](uploads/ed71f658f33be0d1667ec3793680365d/image.png)
 
-## 3\. Mise à jour de la map du jeu (ajout de rocher variables)
+## 3\. Mise à jour de la map du jeu (ajout de rocher à taille variables)
 
 ### Description
 
@@ -67,98 +67,83 @@ Ajouter des rochers indestructible sur la map
 
 ### Spécifications
 
-- Options: Jouer, Quitter
-- Design cohérent avec le reste du jeu. (Pixel art). Correspond à la maquette
+- Tailles et formes pouvant varier
+- Position aléatoire sur la map
+- Limite du nombre de rochers pouvant être fixée au préalable
 
 ### Contraintes
 
-- Seulement à la souris pour l'instant
+- Indestructibles
 
 ### Maquette
 
-## 3\. Menu du jeu
+![image.png](uploads/8eb8bcadefdcccc8334202081e777b63/image.png)
+
+# Les nouvelles fonctionnalités
+
+## 1\. Apparition / Récupération des Power up
 
 ### Description
 
-Créer un menu principal pour naviguer entre les options de jeu.
+Apparition aléatoire des Power-Up et la possibilité pour les joueurs de les récupérer.
 
 ### Spécifications
 
-- Options: Jouer, Quitter
-- Design cohérent avec le reste du jeu. (Pixel art). Correspond à la maquette
+- Bouclier : ajoute 25% points de bouclier (max 100)
+- maxHealth : redonne toute la vie
+- miniHealth : redonne 25% points de vie (max 100)
+- Munition : redonne 1 munitions de bazooka
+- Apparition aléatoire sur la map
 
 ### Contraintes
 
-- Seulement à la souris pour l'instant
+- Un intervalle de temps entre chaque apparition d'un nouveau Power-Up
 
 ### Maquette
 
-![image.png](uploads/ef7e911043d36d8155305049ec9f7507/image.png)
-
-## 4\. Remettre du terrain
+## 2\. Ajout du grappin
 
 ### Description
 
-Permettre de remettre du terrain détruit avec la pioche.
+Ajout d'un grappin comme mécanique de mouvement.
 
 ### Spécifications
 
-- Mise à jour de l'état du terrain.
-- Même zone d'impact que pour enlever du terrain
-
-### Contraintes
-
-- Doit avoir la pioche équipée
-- Cooldown de 1sec (pour tout de même être vulnérable face aux tirs)
+- trajectoire linéaire (pas de balancement).
+- Pas de limite de distance
+- peut équiper n'importe quelle arme/outil en même temps
 
 ### Maquette
 
-![image.png](uploads/a78698f8b0c15edc99276e8b94df63e3/image.png)
+![image.png](uploads/0c6970a309f2cc84232d920e9eaaff06/image.png)
 
-## 5\. Mourir / Réapparaître
-
-### Description
-
-Possibilité de mourir sous les coups de feu et de réapparaître tant qu'il te reste des vies
-
-### Spécifications
-
-- Vie à 0 = Mort
-  * Animation de disparition
-- Réapparition
-  * A une certaine distance du joueur adverse :
-    * Position x : Au moins la moitié de la longueur du terrain de distance entre les adversaires
-    * Position y : Au moins la moitié de la hauteur du terrain de distance entre les adversaires (ne comprend pas la hauteur des interfaces de stats = Impossibilité d'apparaitre dans le trou entre les interfaces de stats)
-
-### Contraintes
-
-- Il doit rester des vies pour réapparaître
-
-## 6\. Ajout d'un mannequin immobile
+## 3\. Salon / Paramétrage de la partie
 
 ### Description
 
-Ajout d'un mannequin immobile pour tester les fonctionnalités
+Ajout d'une scène jouée entre le menu et le jeu en lui-même. Cette scène sera un salon de partie pour la configurer.
 
 ### Spécifications
 
-- Immobile
-- Tire en continu avec la seule arme disponible (le révolver)
-- Vise automatiquement le joueur contrôlé
+- Choix des couleurs des wormies
+- Configuration
+  * 
 
-### Contraintes
-
-- Ne peut pas bouger et n'est pas contrôlé à l'aide d'une manette
-
-## 7\. Viser
+## 4\. Ajout d'un deuxième joueur
 
 ### Description
 
-Permet au joueur de viser
+Ajout d'un deuxième joueur contrôlable avec une manette
+
+## 5\. Gestion des manettes
+
+### Description
+
+Implémentation de la gestion des manettes pour contrôler le 2ème joueur
 
 ### Spécifications
 
-- à la souris pour l'instant
+- 
 - Même système de visée pour toutes les armes et la pioche
 
 ### Contraintes

@@ -20,15 +20,15 @@ Permet au joueur de tirer avec un bazooka et un fusil d'assault, causant ainsi d
   * Munitions limité : 10 munitions
   * Dégâts à l'impact sur le joueur adverse : 40 hp par roquette
   * Destruction du terrain : 2\*2 Tiles \* la taille du wormie
-- Ajout des armes à l'inventaire et à la roue des armes du wormie 
+- Ajout des armes à l'inventaire et à la roue des armes du wormie
 
 ### Contraintes
 
-- Cadence 
+- Cadence
   * Fusil d'assault = rapide
     * Cooldown = 100 ms (0.1 s)
   * Bazooka = très lent
-    * Cooldown =  1 s
+    * Cooldown = 1 s
 
 ### Maquette
 
@@ -38,11 +38,11 @@ Permet au joueur de tirer avec un bazooka et un fusil d'assault, causant ainsi d
 
 ![image.png](uploads/45376165e27efb382b92fda107aeb4e9/image.png)
 
-## 2\. Mise à jour du User Interface (barre de bouclier et munitions)
+## 2\. Mise à jour du HUD (UI)
 
 ### Description
 
-Améliorez l'hud pour afficher la barre de bouclier et le nombre de munitions actuelles du bazooka par joueurs.
+Améliore le HUD pour afficher la barre de bouclier (initialisé à 0) et le nombre actuel de munitions restantes du bazooka.
 
 ### Spécifications
 
@@ -57,9 +57,26 @@ Améliorez l'hud pour afficher la barre de bouclier et le nombre de munitions ac
 
 ### Maquette
 
-![image.png](uploads/cc6cc0453fa8e4c43a94aaec25c36423/image.png)
+![image.png](uploads/ed71f658f33be0d1667ec3793680365d/image.png)
 
-## 3\. Ajout des rochers et de l'eau 
+## 3\. Mise à jour de la map du jeu (ajout de rocher variables)
+
+### Description
+
+Ajouter des rochers indestructible sur la map
+
+### Spécifications
+
+- Options: Jouer, Quitter
+- Design cohérent avec le reste du jeu. (Pixel art). Correspond à la maquette
+
+### Contraintes
+
+- Seulement à la souris pour l'instant
+
+### Maquette
+
+## 3\. Menu du jeu
 
 ### Description
 

@@ -126,8 +126,7 @@ Ajout d'une scène jouée entre le menu et le jeu en lui-même. Cette scène ser
 ### Spécifications
 
 - Choix des couleurs des wormies
-- Configuration
-  * 
+- Configuration \*
 
 ## 4\. Ajout d'un deuxième joueur
 
@@ -143,9 +142,36 @@ Implémentation de la gestion des manettes pour contrôler le 2ème joueur
 
 ### Spécifications
 
-- 
-- Même système de visée pour toutes les armes et la pioche
+- Contrôles : 
+  * Joystick gauche pour se déplacer
+  * Joystick droit pour viser
+  * Croix directionnelle pour changer d'arme
+  * gachette droite pour tirer/creuser
+  * gachette gauche pour remmettre du terrain  
+  * bouton B pour lancer le grappin
 
-### Contraintes
+## 6\. Ajout de l'eau
 
-- Doit pouvoir se déplacer et viser en même temps
+### Description
+
+Ajout d'un système d'eau mortelle pour les wormies. L'eau apparait au début de la partie en bas de la map et ne fera que monter avec l'avancement des joueurs 
+
+## 7\. Ajout des bruitages
+
+### Description
+
+Ajout de bruitages dans le jeu
+
+### Spécifications
+
+- Pour : 
+  * les impacts de
+    * révolver
+    * fusil d'assault
+    * bazooka
+  * creuser et remettre la terre
+  * se déplacer
+  * sauter
+  * mourir
+  * réapparaître/apparaître
+  * ramasser un power-up

@@ -38,11 +38,11 @@ Permet au joueur de tirer avec un bazooka et un fusil d'assault, causant ainsi d
 
 ![image.png](uploads/45376165e27efb382b92fda107aeb4e9/image.png)
 
-## 2\. Création du User Interface (score, barre de vie, ratio mort/élimination)
+## 2\. Mise à jour du User Interface (barre de bouclier et munitions)
 
 ### Description
 
-Développer une interface utilisateur affichant le score, la barre de vie et le ratio mort/élimination.
+Améliorez l'hud pour afficher la barre de bouclier et le nombre de munitions actuelles du bazooka par joueurs.
 
 ### Spécifications
 
@@ -59,7 +59,7 @@ Développer une interface utilisateur affichant le score, la barre de vie et le 
 
 ![image.png](uploads/cc6cc0453fa8e4c43a94aaec25c36423/image.png)
 
-## 3\. Menu du jeu
+## 3\. Ajout des rochers et de l'eau 
 
 ### Description
 

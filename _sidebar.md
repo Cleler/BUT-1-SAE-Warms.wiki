@@ -12,6 +12,8 @@
 ## Cahier des Charges
 
 - **[Diagrammes de Classe](Diagrammes-de-classe) 📊**
+- **[Diagrammes de analyse](Diagrammes-d'analyse) 📊**
+
      <details>
   <summary><strong><span style="font-size: 1.2em;">Version du jeu</span></strong></summary>
   <ul>

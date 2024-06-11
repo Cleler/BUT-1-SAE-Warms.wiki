@@ -294,129 +294,6 @@ class PowerUp {
     +apply()
 }
 
-class HUD {
-    +int score
-    +int health
-    +int lives
-    +int ammo
-    +display()
-}
-
-class MainMenu {
-    +startGame()
-    +quitGame()
-    +accessSettings()
-}
-
-class GameSettingsMenu {
-    +adjustLife()
-    +adjustLives()
-    +adjustAmmo()
-    +adjustPowerUpStats()
-    +adjustImpactZones()
-}
-
-class GameSettings {
-    +int wormLife
-    +int numLives
-    +int ammo
-    +adjustSettings()
-}
-
-class GravitySystem {
-    +applyGravity(Player)
-    +applyGravity(BazookaBullet)
-}
-
-class BazookaBullet {
-    +int damage
-    +move()
-}
-
-Game -- Player
-Player -- Terrain
-Player -- Pickaxe
-Player -- Weapon
-Weapon <|-- Revolver
-Weapon <|-- AssaultRifle
-Weapon <|-- Bazooka
-Player -- GrapplingHook
-Player -- PowerUp
-PowerUp <|-- MaxHealth
-PowerUp <|-- Shield
-PowerUp <|-- Ammo
-Game -- HUD
-Game -- MainMenu
-Game -- GameSettingsMenu
-Game -- GravitySystem
-GameSettingsMenu -- GameSettings
-Bazooka -- BazookaBullet
-MainMenu -- Settings
-
-
-```
-
-**La Version 4 ajoute des paramètres et des options de personnalisation complètes. Cette version reflète une structure de jeu bien équilibrée et complète, et des mécaniques de jeu améliorées.**
-
-````markdown
-```plantuml
-class Game {
-    +start()
-    +end()
-}
-
-class Player {
-    +QString name
-    +int health
-    +int lives
-    +move()
-    +jump()
-    +die()
-    +respawn()
-    +useWeapon()
-}
-
-class Weapon {
-    +QString name
-    +int damage
-    +float cooldown
-    +fire()
-}
-
-class Revolver {
-    +fire()
-}
-
-class AssaultRifle {
-    +fire()
-}
-
-class Bazooka {
-    +int ammo
-    +fire()
-    +reload()
-}
-
-class Pickaxe {
-    +swing()
-    +destroyTerrain()
-    +repairTerrain()
-}
-
-class GrapplingHook {
-    +grapple()
-}
-
-class Terrain {
-    +destroy()
-    +rebuild()
-}
-
-class PowerUp {
-    +QString type
-    +apply()
-}
-
 class HUD{
     +int score
     +int health
@@ -474,5 +351,12 @@ Game "1" -- "1" GameSettingsMenu
 Game "1" -- "1" GravitySystem
 GameSettingsMenu "1" -- "1" GameSettings
 Bazooka "1" -- "many" BazookaBullet
+```
+
+**La Version 4 ajoute des paramètres et des options de personnalisation complètes. Cette version reflète une structure de jeu bien équilibrée et complète, et des mécaniques de jeu améliorées.**
+
+````markdown
+```plantuml
+
 ```
 ````

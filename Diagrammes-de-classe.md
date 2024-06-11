@@ -474,13 +474,8 @@ Game "1" -- "1" GameSettingsMenu
 Game "1" -- "1" GravitySystem
 GameSettingsMenu "1" -- "1" GameSettings
 Bazooka "1" -- "many" BazookaBullet
-
 ```
 
-
-**La Version 3 développe davantage la conception du jeu avec des classes et des méthodes supplémentaires. De nouveaux éléments incluent les PowerUp, le grappin et des armes spécialisées comme le Bazooka.**
-
-# Version 4 
 ```plantuml
 class Game {
     +start()

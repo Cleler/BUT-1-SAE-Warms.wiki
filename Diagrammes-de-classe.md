@@ -359,7 +359,6 @@ MainMenu -- Settings
 **La Version 4 ajoute des paramètres et des options de personnalisation complètes. Cette version reflète une structure de jeu bien équilibrée et complète, et des mécaniques de jeu améliorées.**
 
 ````markdown
-# Version 3
 ```plantuml
 class Game {
     +start()
@@ -597,4 +596,5 @@ Game "1" -- "1" GameSettingsMenu
 Game "1" -- "1" GravitySystem
 GameSettingsMenu "1" -- "1" GameSettings
 Bazooka "1" -- "many" BazookaBullet
+```
 ````

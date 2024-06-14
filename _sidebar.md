@@ -8,7 +8,7 @@
 - **[Cas d'utilisation](cahier-des-charges/cas-d-utilisation) 🔍**
 - **[Personnas](cahier-des-charges/personnas) 👥**
 - **[Maquette](maquette) 🖌️**
-- **[Planning previsionel](planning) **
+- **[Planning previsionel](planning)**
 
 ## Cahier des Charges
 
